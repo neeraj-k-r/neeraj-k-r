@@ -1,43 +1,8 @@
 {
   "username": "neeraj-k-r",
-  "generated_at": "2026-11-28T15:51:59.550648+00:00",
-  "total_last_year": 2399,
+  "generated_at": "2026-11-29T07:49:57.783811+00:00",
+  "total_last_year": 2416,
   "contributions": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1855,7 +1820,12 @@
     },
     {
       "date": "2026-11-28",
-      "count": 1,
+      "count": 14,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 4,
       "level": 1
     }
   ],
